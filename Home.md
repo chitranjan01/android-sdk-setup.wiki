@@ -1,0 +1,2 @@
+# Welcome to the Android SDK Setup wiki!
+Android Software Development Kit (SDK) is set of tools which are used to compile Android Application from source code. Using the terminal we can compile android app from source. You can manually install the Android SDK by following the steps give below or you can automate the installation process using the install script present in the Github [repository](https://github.com/chitranjan01/android-sdk-setup).
